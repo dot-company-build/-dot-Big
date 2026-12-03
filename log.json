@@ -5,6 +5,16 @@
   "media_id": "18513719083101493",
   "format": "carousel",
   "source_slug": "avz-krdn-qfl-apartman-dr-mdt-ajarh-mmanat-az-hq-ast",
-  "case_no": 1
+  "case_no": 1,
+  "status": "replaced — owner deletes manually"
+ },
+ {
+  "id": "001-qofl-r2",
+  "date": "2026-12-03",
+  "media_id": "18122591300043989",
+  "format": "carousel",
+  "source_slug": "avz-krdn-qfl-apartman-dr-mmanat-az-hq-ast",
+  "case_no": 1,
+  "gates": "7178855bfc51"
  }
 ]
