@@ -1,0 +1,10 @@
+{
+ "rule": "Exactly 5 per post: 1 brand + 1 audience + 1 broad + 2 niche that literally match the post topic. No ZWNJ inside hashtags (Instagram breaks them); use _. Hashtags classify the post; reach comes from sends, watch time and caption keywords (Mosseri 2025). Review the bank monthly from vidIQ outlier captions + Windsor insights (which tags appear on our top-reach posts).",
+ "evidence": "vidIQ outlier search 2026-12-03 (Persian real-estate/legal reels Jun–Dec 2026): breakout posts use few or no hashtags; winning hooks are contrarian warnings («ملک نخر»، «تا وقتی این ۵ تا استعلام رو نگرفتی»). Search volume per tag is NOT measured by any connected tool.",
+ "tiers": {
+  "brand":    {"pick": 1, "tags": ["#قرائن"]},
+  "audience": {"pick": 1, "tags": ["#ایرانیان_خارج_از_کشور", "#ایرانیان_مقیم_کانادا", "#ایرانیان_آلمان", "#ایرانیان_مقیم_آمریکا", "#مهاجرت"]},
+  "broad":    {"pick": 1, "tags": ["#ملک", "#خرید_ملک", "#املاک", "#مسکن"]},
+  "niche":    {"pick": 2, "tags": ["#مدیریت_ملک", "#اجاره_ملک", "#قرارداد_اجاره", "#مستاجر", "#صاحبخانه", "#وکالتنامه", "#سند_ملک", "#پیش_فروش", "#پیش_خرید", "#قولنامه", "#حقوق_ملکی", "#قانون_ملک", "#پارکینگ", "#مشاعات", "#ساخت_و_ساز", "#آپارتمان"]}
+ }
+}

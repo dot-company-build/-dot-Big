@@ -1,0 +1,10 @@
+{
+ "gate": "G1-text",
+ "pass": false,
+ "fails": [
+  "hashtag #ملک_در_ایران not in approved bank (gates/hashtags.json)"
+ ],
+ "warns": [],
+ "formal": 2,
+ "colloquial": 15
+}

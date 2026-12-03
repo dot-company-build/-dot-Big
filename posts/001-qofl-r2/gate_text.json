@@ -1,0 +1,8 @@
+{
+ "gate": "G1-text",
+ "pass": true,
+ "fails": [],
+ "warns": [],
+ "formal": 1,
+ "colloquial": 13
+}

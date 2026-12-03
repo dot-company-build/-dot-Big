@@ -1,0 +1,38 @@
+[
+ {
+  "slide": 1,
+  "overflow": false,
+  "min_font": 36,
+  "fonts_loaded": true
+ },
+ {
+  "slide": 2,
+  "overflow": false,
+  "min_font": 34,
+  "fonts_loaded": true
+ },
+ {
+  "slide": 3,
+  "overflow": false,
+  "min_font": 34,
+  "fonts_loaded": true
+ },
+ {
+  "slide": 4,
+  "overflow": false,
+  "min_font": 34,
+  "fonts_loaded": true
+ },
+ {
+  "slide": 5,
+  "overflow": false,
+  "min_font": 34,
+  "fonts_loaded": true
+ },
+ {
+  "slide": 6,
+  "overflow": false,
+  "min_font": 36,
+  "fonts_loaded": true
+ }
+]
